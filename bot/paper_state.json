@@ -1,7 +1,7 @@
 {
   "start_date": "2026-06-16",
   "starting_equity": 10000.0,
-  "equity": 9752.06,
+  "equity": 9752.07,
   "closed": [
     {
       "symbol": "META",
@@ -16,8 +16,8 @@
       "symbol": "NVDA",
       "entry_date": "2026-07-16",
       "exit_date": "2026-07-28",
-      "entry": 209.94,
-      "exit": 195.19,
+      "entry": 209.6,
+      "exit": 194.88,
       "reason": "stop-loss",
       "r": -1.0
     },
@@ -70,8 +70,8 @@
       "symbol": "NVDA",
       "entry_date": "2026-08-06",
       "exit_date": "2026-10-28",
-      "entry": 221.28,
-      "exit": 214.36,
+      "entry": 220.93,
+      "exit": 214.02,
       "reason": "ema-exit",
       "r": -0.44
     },
