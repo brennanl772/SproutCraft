@@ -1,14 +1,14 @@
 {
   "start_date": "2026-06-16",
   "starting_equity": 10000.0,
-  "equity": 9752.07,
+  "equity": 9752.0,
   "closed": [
     {
       "symbol": "META",
       "entry_date": "2026-07-15",
       "exit_date": "2026-07-23",
-      "entry": 663.08,
-      "exit": 612.31,
+      "entry": 662.57,
+      "exit": 611.85,
       "reason": "stop-loss",
       "r": -1.0
     },
@@ -34,8 +34,8 @@
       "symbol": "META",
       "entry_date": "2026-09-11",
       "exit_date": "2026-09-21",
-      "entry": 652.99,
-      "exit": 738.86,
+      "entry": 652.5,
+      "exit": 738.3,
       "reason": "take-profit",
       "r": 2.0
     },
